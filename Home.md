@@ -12,4 +12,4 @@ You can read modules documentation:
 - [LOD (List of dictionaries)](LOD-(List-of-dictionaries))
 - [lod_xyv](LOD_XYV)
 - [lod_ymv](LOD_YMV)
-- [lol](LOL)
+- [lol (List of lists)](LOL-(List-of-lists))
