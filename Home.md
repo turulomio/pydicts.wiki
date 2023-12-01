@@ -1,7 +1,3 @@
-
-
-## MODULES
-
 PyDicts uses several acronyms to call modulues, functions and parameters
 
 - lod: List of dictionaries `[{"a":1,"b":2}, {"a":3,"b":4}]`
