@@ -1,8 +1,8 @@
-## def lol_add_column(rows, index, column):
+## lol_add_column
 
-## def list_remove_positions(l, listindex):
+## list_remove_positions
 
-## def lol_remove_columns(rows, listindex):
+## lol_remove_columns
 
 ## def lol_remove_rows(rows, listindex):
 
