@@ -1,5 +1,3 @@
-# PyDicts - LOL (List of lists)
-
 ## def lol_add_column(rows, index, column):
 
 ## def list_remove_positions(l, listindex):
