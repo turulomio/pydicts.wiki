@@ -10,6 +10,6 @@ PyDicts uses several acronyms to call modulues, functions and parameters
 You can read modules documentation:
 
 - [LOD (List of dictionaries)](LOD-(List-of-dictionaries))
-- [LOD_XYV (List of dictionaries with X, Y and values keys)](LOD_XYV)
+- [LOD_XYV (List of dictionaries with X, Y and values keys)](LOD_XYV-(List-of-dictionaries-with-X,-Y-and-values-keys))
 - [LOD_YMV (List of dictionaries with year, month and values keys)](LOD_YMV-(List-of-dictionaries-with-year,-month-and-values-keys))
 - [LOL (List of lists)](LOL-(List-of-lists))
