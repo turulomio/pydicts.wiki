@@ -1,6 +1,5 @@
-# PyDicts - LOD (List of Directories)
 
-### dod2lod
+# dod2lod
 
 Converts a dictionary of dictionaries (dod) to a list of dictionaries (lod), ignoring dictionary keys
 
@@ -11,7 +10,7 @@ Converts a dictionary of dictionaries (dod) to a list of dictionaries (lod), ign
 [{'a': 1, 'b': 2}, {'a': 1, 'b': 2}]
 
 ```
-### lod2dictkv
+## lod2dictkv
 
 ### lod2dod
 
