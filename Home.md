@@ -11,5 +11,5 @@ You can read modules documentation:
 
 - [LOD (List of dictionaries)](LOD-(List-of-dictionaries))
 - [lod_xyv](LOD_XYV)
-- [lod_ymv](LOD_YMV)
-- [lol (List of lists)](LOL-(List-of-lists))
+- [lod_ymv (List of dictionaries with year, month and values keys)](LOD_YMV)
+- [LOL (List of lists)](LOL-(List-of-lists))
