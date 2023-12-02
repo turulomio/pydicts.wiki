@@ -2,20 +2,16 @@
 
 ## lol_print
 
-# lod_print
-
 Prints a list of lists in a tabulated way
 
 ```python
 >>> from pydicts.lol import lol_print
->>> lod_=[{"a":1, "b":4},{"a":2, "b":None}]
->>> lod_print(lod_)
-+-----+-----+
-|   a |   b |
-|-----+-----|
-|   1 |   4 |
-|   2 |     |
-+-----+-----+
+>>> lol_=[[1, 2, 3], [4, 5, 6]]
+>>> lol.lol_print(lol_)
++---+---+---+
+| 1 | 2 | 3 |
+| 4 | 5 | 6 |
++---+---+---+
 ```
 
 
