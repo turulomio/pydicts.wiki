@@ -1,15 +1,34 @@
 ## lol_add_column
 
+## lol_print
+
+# lod_print
+
+Prints a list of lists in a tabulated way
+
+```python
+>>> from pydicts.lol import lol_print
+>>> lod_=[{"a":1, "b":4},{"a":2, "b":None}]
+>>> lod_print(lod_)
++-----+-----+
+|   a |   b |
+|-----+-----|
+|   1 |   4 |
+|   2 |     |
++-----+-----+
+```
+
+
 ## list_remove_positions
 
 ## lol_remove_columns
 
-## def lol_remove_rows(rows, listindex):
+## lol_remove_rows
 
-## def lol_transposed(lol):
+## lol_transposed
 
-## def lol_get_column(lol, column):
+## lol_get_column
 
-## def lol_sum_row(row, from_index, to_index, zerovalue=0):
+## lol_sum_row
 
-## def lol_sum_column(lol, column, from_index, to_index, zerovalue=0):
+## lol_sum_column
